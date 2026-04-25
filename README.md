@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Sadia Afrin Oaishy (Oishy) 👋
 
-<!--
-**Oishy95/Oishy95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE Student from Bangladesh  
+💻 Currently learning Python  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 I’m Learning
+- Python  
+- Basic Programming  
+- AI (beginner level)  
+
+---
+
+## 🎯 My Goal
+I want to become a skilled programmer and study abroad.
+
+---
+
+## 📌 My Projects
+- Currently learning and building my first projects  
+- More projects coming soon...
+
+---
+
+## 📫 Contact
+- Email: afrinoishy10 [at] gmail [dot]com## Hi there 👋
+
